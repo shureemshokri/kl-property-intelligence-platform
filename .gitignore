@@ -1,0 +1,42 @@
+#Python
+__pycache__/
+*py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+#Environment variables
+.env
+
+# Testing
+/pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Windows
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Local data
+data/raw/
+data/processed/
+
+# Database
+*.db
