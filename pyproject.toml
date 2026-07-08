@@ -1,0 +1,35 @@
+[project]
+name = "kl-property-intelligence-platform"
+version = "0.1.0"
+description = "End-to-end Property Intelligence Platform for Kuala Lumpur"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [
+    {name = "Ahmad Shureem Mohd Shokri"}
+]
+
+dependencies = []
+
+[tool.black]
+line-length = 88
+target-version = ["py312"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+select = [
+    "E",
+    "F",
+    "I",
+    "UP",
+    "B"
+]
+
+[tool.isort]
+profile = "black"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
